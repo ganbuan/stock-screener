@@ -1,0 +1,10 @@
+# Your own stock list
+universe.csv
+
+# Files made by the scripts
+*.parquet
+runs/
+
+# Python
+__pycache__/
+.venv/
