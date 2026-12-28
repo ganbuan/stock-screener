@@ -1,0 +1,26 @@
+ticker,sector,industry
+AAPL,Technology,Consumer Electronics
+MSFT,Technology,Software - Infrastructure
+NVDA,Technology,Semiconductors
+AMD,Technology,Semiconductors
+AVGO,Technology,Semiconductors
+MU,Technology,Semiconductors
+PLTR,Technology,Software - Infrastructure
+CRWD,Technology,Software - Infrastructure
+GOOGL,Communication Services,Internet Content & Information
+META,Communication Services,Internet Content & Information
+NFLX,Communication Services,Entertainment
+AMZN,Consumer Cyclical,Internet Retail
+TSLA,Consumer Cyclical,Auto Manufacturers
+HD,Consumer Cyclical,Home Improvement Retail
+WMT,Consumer Defensive,Discount Stores
+KO,Consumer Defensive,Beverages - Non-Alcoholic
+LLY,Healthcare,Drug Manufacturers - General
+UNH,Healthcare,Healthcare Plans
+JPM,Financial Services,Banks - Diversified
+GS,Financial Services,Capital Markets
+CAT,Industrials,Farm & Heavy Construction Machinery
+GE,Industrials,Aerospace & Defense
+XOM,Energy,Oil & Gas Integrated
+NEM,Basic Materials,Gold
+NEE,Utilities,Utilities - Regulated Electric
